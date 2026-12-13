@@ -1,0 +1,193 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Miles to You</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <!-- START SCREEN -->
+
+    <div id="start-screen">
+
+        <p class="subtitle">
+            A birthday adventure for Aiden
+        </p>
+
+        <h1>MILES<br>TO YOU</h1>
+
+        <p>No distance is too far</p>
+
+        <button id="start-button">
+            Start Your Journey
+        </button>
+
+        <p class="signature">
+            Made with love, by Jenn ♡
+        </p>
+
+    </div>
+
+
+    <!-- GAME SCREEN -->
+
+    <div id="game-screen" hidden>
+
+        <div id="game-header">
+            MILES TO YOU
+        </div>
+
+        <div id="game-stats">
+
+            <div class="stat">
+
+                <span class="stat-label">
+                    Distance remaining
+                </span>
+
+                <span class="stat-value">
+                    <span id="distance">346</span> km
+                </span>
+
+            </div>
+
+            <div class="stat">
+
+                <span class="stat-label">
+                    Gummy bears
+                </span>
+
+                <span class="stat-value" id="score">
+                    0
+                </span>
+
+            </div>
+
+        </div>
+
+
+        <!-- JOURNEY PROGRESS BAR -->
+
+        <div id="progress-container">
+
+            <div id="progress-track">
+
+                <div id="progress-bar"></div>
+
+            </div>
+
+            <div id="progress-labels">
+
+                <span>Aiden</span>
+                <span>Jenn ♡</span>
+
+            </div>
+
+        </div>
+
+
+        <!-- GAME CANVAS -->
+
+        <canvas id="game-canvas"></canvas>
+
+
+        <!-- STEERING CONTROLS -->
+
+        <div id="controls">
+
+            <button id="left-button" aria-label="Steer left">
+                ←
+            </button>
+
+            <button id="right-button" aria-label="Steer right">
+                →
+            </button>
+
+        </div>
+
+        <p id="instructions">
+            Tap the arrows to steer
+        </p>
+
+    </div>
+
+
+    <!-- FINISH SCREEN -->
+
+    <div id="finish-screen" hidden>
+
+        <p class="subtitle">
+            346 km complete
+        </p>
+
+        <h2>YOU MADE IT!</h2>
+
+        <p>Happy Birthday Aiden ♡</p>
+
+        <div id="final-stats">
+
+            <p>Distance travelled: 346 km</p>
+
+            <p>
+                Gummy bears collected:
+                <span id="final-score">0</span>
+            </p>
+
+        </div>
+
+        <div id="envelope">✉</div>
+
+        <button id="card-button">
+            Open Your Birthday Card
+        </button>
+
+        <button id="replay-button">
+            Drive Again
+        </button>
+
+        <p class="signature">
+            Made with love, by Jenn ♡
+        </p>
+
+    </div>
+
+
+    <!-- BIRTHDAY CARD SCREEN -->
+
+    <div id="card-screen" hidden>
+
+        <img
+            id="birthday-card"
+            src="assets/birthday-card.png"
+            alt="Happy Birthday Aiden"
+            width="1200"
+            height="1800"
+        >
+
+        <button id="back-button">
+            Go Back
+        </button>
+
+        <p class="signature">
+            Made with love, by Jenn ♡
+        </p>
+
+    </div>
+
+
+    <script src="game.js"></script>
+
+</body>
+
+</html>
